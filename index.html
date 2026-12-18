@@ -1,0 +1,747 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lernseite LF 3-2 lösbare Fügeverbindungen</title>
+<meta name="claude:search" content="Lernseite für eine Klassenarbeit im Lernfeld 3-2 (lösbare Fügeverbindungen): Schrauben, Rohrverbindungen und Blindnieten. Enthält Lernstoff, Karteikarten, einen Selbsttest mit Auswertung und die Kann-Liste zum Abhaken. Schlichtes Layout in Blau und Grau, hell und dunkel.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f6f9;--surface:#fff;--ink:#18212c;--muted:#566273;--line:#d6dce5;--accent:#1f4f9c;--accent-soft:#e2eaf6;--good:#1b7443;--good-soft:#e1f2e9;--bad:#b3261e;--bad-soft:#f9e4e2;--warn-soft:#fdf1d6;--display:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#11161c;--surface:#19202a;--ink:#e5eaf0;--muted:#98a4b4;--line:#2b3542;--accent:#86adf0;--accent-soft:#1f2e47;--good:#5cc08a;--good-soft:#1a3326;--bad:#f08a82;--bad-soft:#3a2123;--warn-soft:#3a3118;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#11161c;--surface:#19202a;--ink:#e5eaf0;--muted:#98a4b4;--line:#2b3542;--accent:#86adf0;--accent-soft:#1f2e47;--good:#5cc08a;--good-soft:#1a3326;--bad:#f08a82;--bad-soft:#3a2123;--warn-soft:#3a3118;color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 var(--display)}
+h1,h2,h3{text-wrap:balance;line-height:1.25;margin:0}
+p{margin:0 0 .75em}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header.top{background:var(--surface);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.wrap{max-width:980px;margin:0 auto;padding:0 16px}
+.head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:14px 0 8px;flex-wrap:wrap}
+.head h1{font-size:1.2rem;font-weight:600}
+.head span{color:var(--muted);font-size:.9rem}
+nav.tabs{display:flex;gap:4px;overflow-x:auto;padding-bottom:0}
+nav.tabs button{font:inherit;background:none;border:0;border-bottom:3px solid transparent;color:var(--muted);padding:10px 14px;cursor:pointer;white-space:nowrap;font-weight:500}
+nav.tabs button:hover{color:var(--ink)}
+nav.tabs button[aria-selected="true"]{color:var(--accent);border-bottom-color:var(--accent)}
+button:focus-visible,summary:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+main{padding:24px 0 64px}
+.panel[hidden]{display:none}
+.panel>h2{font-size:1.5rem;margin-bottom:6px}
+.lead{color:var(--muted);margin-bottom:20px;max-width:65ch}
+</style>
+<header class="top">
+<div class="wrap">
+<div class="head"><h1>Lernfeld 3-2 · Lösbare Fügeverbindungen</h1><span>Schrauben · Rohrverbindungen · Blindniete</span></div>
+<nav class="tabs" role="tablist" aria-label="Bereiche">
+<button role="tab" data-tab="start" aria-selected="true">Start</button>
+<button role="tab" data-tab="stoff" aria-selected="false">Lernstoff</button>
+<button role="tab" data-tab="karten" aria-selected="false">Karteikarten</button>
+<button role="tab" data-tab="test" aria-selected="false">Selbsttest</button>
+<button role="tab" data-tab="kann" aria-selected="false">Kann-Liste</button>
+</nav>
+</div>
+</header>
+<main class="wrap">
+
+<style>
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:16px 18px}
+.box h3{font-size:1.02rem;margin-bottom:8px}
+.box ol,.box ul{margin:0;padding-left:1.2em}
+.box li{margin-bottom:.35em}
+.stat{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:20px}
+.stat div{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:12px 16px;min-width:140px}
+.stat b{display:block;font-size:1.6rem;font-variant-numeric:tabular-nums;color:var(--accent)}
+.stat small{color:var(--muted)}
+.btn{font:inherit;background:var(--accent);color:#fff;border:0;border-radius:6px;padding:9px 16px;cursor:pointer;font-weight:500}
+:root[data-theme="dark"] .btn{color:#0d1624}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .btn{color:#0d1624}}
+.btn.alt{background:var(--surface);color:var(--ink);border:1px solid var(--line)}
+.btn:hover{filter:brightness(1.08)}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.pill{display:inline-block;font-size:.78rem;font-weight:600;border-radius:99px;padding:1px 9px;background:var(--accent-soft);color:var(--accent)}
+.pill.p3{background:var(--bad-soft);color:var(--bad)}
+.pill.p2{background:var(--warn-soft);color:var(--ink)}
+.pill.p1{background:var(--good-soft);color:var(--good)}
+</style>
+<section class="panel" id="p-start">
+<h2>Klassenarbeit LF 3-2</h2>
+<p class="lead">Alles aus der Kann-Liste und den Arbeitsblättern an einer Stelle. Arbeite von oben nach unten: erst lesen, dann Karteikarten, dann Selbsttest. Was im Selbsttest falsch war, steht danach mit Erklärung in der Auswertung.</p>
+<div class="stat">
+<div><b id="s-kann">0 %</b><small>Kann-Liste beherrscht</small></div>
+<div><b id="s-karten">0 / 0</b><small>Karten gewusst</small></div>
+<div><b id="s-test">–</b><small>letzter Selbsttest</small></div>
+</div>
+<div class="grid2">
+<div class="box"><h3>Kurzplan bei wenig Zeit</h3>
+<ol>
+<li>Lernstoff durchgehen: Normbezeichnung, Festigkeitsklassen, Drehmoment (Aufgaben mit Wichtigkeit 3).</li>
+<li>Karteikarten einmal komplett durchgehen.</li>
+<li>Selbsttest mit 20 Fragen machen.</li>
+<li>Falsche Fragen noch einmal im Lernstoff nachlesen.</li>
+<li>Kann-Liste ehrlich abhaken.</li>
+</ol></div>
+<div class="box"><h3>Wichtigkeit laut Kann-Liste</h3>
+<p><span class="pill p1">1</span> Alle „1“-er beherrschen: reicht für eine 4.</p>
+<p><span class="pill p2">2</span> Alle „2“-er selbstständig lösen: Richtung 2.</p>
+<p><span class="pill p3">3</span> Auch die „3“-er präzise: Richtung 1.</p>
+<p class="row"><button class="btn" data-go="stoff">Zum Lernstoff</button><button class="btn alt" data-go="test">Gleich testen</button></p></div>
+<div class="box"><h3>Merksatz des Lernfelds</h3>
+<p>Nach dem Lösen kann man die gefügten Bauteile weiter verwenden. Das unterscheidet lösbare von unlösbaren Verbindungen wie Schweißen, Löten, Kleben oder Nieten mit Vollniet.</p></div>
+<div class="box"><h3>Im Buch und Tabellenbuch nachschlagen</h3>
+<p>Manche Antworten hängen von deinem Buch ab (Seitenzahlen, Tabellenwerte). Sie sind hier mit „Tabellenbuch prüfen“ markiert. Schlag sie einmal selbst nach und trag die Zahl ein, dann sitzt sie.</p></div>
+</div>
+</section>
+
+<style>
+details.sec{background:var(--surface);border:1px solid var(--line);border-radius:8px;margin-bottom:10px}
+details.sec>summary{cursor:pointer;padding:13px 16px;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:12px;align-items:center}
+details.sec>summary::-webkit-details-marker{display:none}
+details.sec>summary::after{content:"+";color:var(--muted);font-weight:400;font-size:1.3rem;line-height:1}
+details.sec[open]>summary::after{content:"–"}
+details.sec[open]>summary{border-bottom:1px solid var(--line)}
+.body{padding:14px 16px 6px}
+.body h4{margin:14px 0 6px;font-size:.95rem}
+.body ul{margin:0 0 .8em;padding-left:1.2em}
+.body li{margin-bottom:.3em}
+.tw{overflow-x:auto;margin:0 0 1em}
+table{border-collapse:collapse;width:100%;font-size:.93rem}
+th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+th{background:var(--accent-soft);font-weight:600}
+code,.mono{font-family:var(--mono);font-size:.9em}
+.formula{font-family:var(--mono);background:var(--accent-soft);border-radius:6px;padding:9px 12px;margin:0 0 .9em;display:inline-block}
+.check{background:var(--warn-soft);border-radius:6px;padding:8px 12px;font-size:.9rem;margin:0 0 1em}
+.calc{display:flex;gap:12px;flex-wrap:wrap;align-items:end;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:12px;margin:0 0 1em}
+.calc label{display:flex;flex-direction:column;font-size:.85rem;color:var(--muted);gap:3px}
+.calc input{font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:7px 9px;width:130px}
+.calc output{font-family:var(--mono);font-weight:500;padding:8px 0}
+.toc{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.toc button{font:inherit;font-size:.9rem;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:99px;padding:5px 13px;cursor:pointer}
+.toc button:hover{border-color:var(--accent);color:var(--accent)}
+h3.grp{font-size:1.1rem;margin:22px 0 10px;color:var(--accent)}
+</style>
+<section class="panel" id="p-stoff" hidden>
+<h2>Lernstoff</h2>
+<p class="lead">Nach Themenbereichen der Kann-Liste geordnet. Die Nummern in Klammern sind die Aufgaben der Kann-Liste.</p>
+<div class="toc">
+<button data-open="s-schrauben">Schrauben</button>
+<button data-open="s-rohr">Rohrverbindungen</button>
+<button data-open="s-niet">Blindniete</button>
+</div>
+
+<h3 class="grp" id="s-schrauben">Schrauben</h3>
+
+<details class="sec" open><summary>Kraftschluss und Schraubenformen (1, 6)</summary><div class="body">
+<p>Eine Schraubverbindung ist <b>kraftschlüssig</b>: Die Schraube spannt die Bauteile mit der Vorspannkraft zusammen. Querkräfte werden durch die Reibung zwischen den Bauteilen übertragen, nicht durch die Schraube selbst. Löst man die Schraube, bleiben alle Teile unbeschädigt.</p>
+<h4>Schraubenformen (Kopfarten)</h4>
+<div class="tw"><table>
+<tr><th>Form</th><th>Merkmal</th></tr>
+<tr><td>Sechskantschraube</td><td>Standard im Maschinen- und Anlagenbau, Antrieb mit Schlüssel (ISO 4014, ISO 4017)</td></tr>
+<tr><td>Zylinderschraube mit Innensechskant</td><td>Kopf kann versenkt werden, Antrieb mit Sechskantstift (ISO 4762)</td></tr>
+<tr><td>Senkschraube</td><td>Kopf schließt bündig mit der Oberfläche ab</td></tr>
+<tr><td>Linsenschraube</td><td>Flach gewölbter Kopf, meist mit Schlitz oder Kreuzschlitz</td></tr>
+<tr><td>Schlitzschraube</td><td>Antrieb mit Schraubendreher</td></tr>
+<tr><td>Gewindestift</td><td>Ohne Kopf, zum Fixieren (zum Beispiel Nabe auf Welle)</td></tr>
+<tr><td>Stiftschraube</td><td>Beidseitig Gewinde, wird in ein Bauteil eingeschraubt</td></tr>
+<tr><td>Flügelschraube</td><td>Von Hand lösbar ohne Werkzeug</td></tr>
+</table></div>
+</div></details>
+
+<details class="sec"><summary>Normbezeichnung, Schaft und Länge (2, 3, 4)</summary><div class="body">
+<div class="formula">Sechskantschraube ISO 4014 – M12 x 80 – 8.8</div>
+<ul>
+<li><b>Sechskantschraube</b>: Benennung (Kopfform)</li>
+<li><b>ISO 4014</b>: Nummer der Norm</li>
+<li><b>M12</b>: metrisches Gewinde, Nenndurchmesser 12 mm</li>
+<li><b>80</b>: Länge l in mm, gemessen von der Kopfauflage bis zum Schraubenende</li>
+<li><b>8.8</b>: Festigkeitsklasse</li>
+</ul>
+<h4>ISO 4014 und ISO 4017</h4>
+<ul>
+<li><b>ISO 4014</b>: Sechskantschraube <b>mit Schaft</b>. Ein Stück direkt unter dem Kopf hat kein Gewinde.</li>
+<li><b>ISO 4017</b>: Sechskantschraube <b>mit Gewinde bis Kopf</b> (Vollgewinde).</li>
+</ul>
+<h4>Abkürzungen in der Schraubenskizze</h4>
+<ul>
+<li><b>l</b>: Schraubenlänge (ohne Kopf)</li>
+<li><b>l<sub>s</sub></b>: Schaftlänge, also der glatte Bereich ohne Gewinde</li>
+<li><b>b</b>: Gewindelänge</li>
+<li><b>k</b>: Kopfhöhe</li>
+<li><b>s</b>: Schlüsselweite</li>
+</ul>
+<h4>Der Schaft</h4>
+<p>Der Schaft ist der glatte, ungewindete Teil der Schraube zwischen Kopf und Gewinde. Er hat den vollen Nenndurchmesser und nimmt Querkräfte besser auf als das Gewinde.</p>
+<h4>Arbeitsblatt „Normbezeichnung Schrauben“</h4>
+<ul>
+<li>Metrisches Gewinde, Nenndurchmesser 8 mm, Länge 75 mm, Festigkeitsklasse 8.8, Gewinde bis Kopf:<br><code>Sechskantschraube ISO 4017 – M8 x 75 – 8.8</code></li>
+<li>Dieselben Vorgaben „mit Schaft“:<br><code>Sechskantschraube ISO 4014 – M8 x 75 – 8.8</code></li>
+<li>Maximale Kopfhöhe M12, Seitenzahlen, ob es 10.9 oder M16 x 55 gibt: <b>im eigenen Tabellenbuch nachsehen</b>, die Werte stehen in der Normtabelle der Schraube.</li>
+</ul>
+<p class="check">Tabellenbuch prüfen: Seite zu „Sechskantschrauben“, Kopfhöhe k bei M12, ob die Länge 55 mm bei M16 in der Längenreihe vorkommt.</p>
+</div></details>
+
+<details class="sec"><summary>Gewindearten (5)</summary><div class="body">
+<div class="tw"><table>
+<tr><th>Gewinde</th><th>Kurzzeichen</th><th>Verwendung</th></tr>
+<tr><td>Metrisches ISO-Gewinde (Regelgewinde)</td><td>M12</td><td>Befestigungsschrauben</td></tr>
+<tr><td>Metrisches Feingewinde</td><td>M12 x 1,25</td><td>Befestigung bei dünnwandigen Teilen oder zum Feineinstellen</td></tr>
+<tr><td>Whitworth-Rohrgewinde (zylindrisch)</td><td>G 1/2</td><td>Rohrverschraubungen, Maß in Zoll</td></tr>
+<tr><td>Rohrgewinde kegelig, dichtend</td><td>R 1/2</td><td>Gewinde dichtet selbst mit Dichtmittel</td></tr>
+<tr><td>Trapezgewinde</td><td>Tr 20 x 4</td><td>Bewegungsgewinde (Spindeln, Schraubstock)</td></tr>
+<tr><td>Sägengewinde</td><td>S 20 x 4</td><td>Bewegungsgewinde mit Kraft in einer Richtung</td></tr>
+<tr><td>Rundgewinde</td><td>Rd 40 x 1/6</td><td>Schmutzunempfindlich (Feuerwehrkupplung, Glühlampensockel)</td></tr>
+</table></div>
+<p>Befestigungsgewinde haben ein Spitzgewinde mit 60° Flankenwinkel. Bewegungsgewinde wandeln eine Drehung in eine Längsbewegung um.</p>
+</div></details>
+
+<details class="sec"><summary>Rechts- und Linksgewinde (9)</summary><div class="body">
+<ul>
+<li><b>Drehsinn</b> sagt, in welche Richtung man die Schraube dreht, damit sie hineingeht.</li>
+<li><b>Rechtsgewinde</b> (normal): im Uhrzeigersinn eindrehen, gegen den Uhrzeigersinn lösen.</li>
+<li><b>Linksgewinde</b>: gegen den Uhrzeigersinn eindrehen, im Uhrzeigersinn lösen. Kennzeichnung mit „LH“.</li>
+</ul>
+<h4>Wo gibt es Linksgewinde?</h4>
+<ul>
+<li>Brenngasflaschen (Acetylen, Propan) und ihre Anschlüsse, damit man sie nicht mit Sauerstoff verwechselt</li>
+<li>Linkes Pedal am Fahrrad, damit es sich beim Treten nicht löst</li>
+<li>Spindel von Winkelschleifern und Kreissägen, Spannschlösser</li>
+</ul>
+<h4>Spannschloss</h4>
+<p>Ein Ende hat Rechts-, das andere Linksgewinde. Dreht man das Mittelstück in eine Richtung, ziehen sich beide Enden gleichzeitig zusammen (oder fahren beide auseinander). Man spannt das Seil, ohne die Enden mitdrehen zu müssen, und erreicht doppelt so viel Spannweg je Umdrehung.</p>
+</div></details>
+
+<details class="sec"><summary>Durchsteck- und Einziehverbindung, Linienarten (7, 8)</summary><div class="body">
+<h4>Durchsteckverbindung</h4>
+<p>Die Schraube wird durch Durchgangslöcher beider Bauteile gesteckt und auf der anderen Seite mit einer <b>Mutter</b> angezogen. In der Zeichnung sind Schraube und Mutter, oft mit Scheibe, nicht geschnitten (sie liegen im Längsschnitt, werden aber nicht schraffiert).</p>
+<h4>Einziehverbindung</h4>
+<p>Es gibt keine Mutter. Ein Bauteil hat ein Durchgangsloch, das andere ein <b>Gewinde</b>. Die Schraube wird in dieses Gewinde eingezogen. Das Gewindeende ist in der Zeichnung zu sehen.</p>
+<h4>Linien im Technischen Zeichnen</h4>
+<div class="tw"><table>
+<tr><th>Linienart</th><th>Bedeutung</th></tr>
+<tr><td>Volllinie breit</td><td>Sichtbare Kanten und Umrisse, Gewindeende</td></tr>
+<tr><td>Volllinie schmal</td><td>Schraffur, Maßlinien, Gewindegrund</td></tr>
+<tr><td>Strichlinie schmal</td><td>Verdeckte Kanten</td></tr>
+<tr><td>Strichpunktlinie schmal</td><td>Mittellinien, Symmetrieachsen</td></tr>
+</table></div>
+<p class="check">Auf dem Arbeitsblatt: Mittellinie der Schraube = Strichpunktlinie schmal, Schraffur der Bauteile = Volllinie schmal, Kante zwischen den Bauteilen = Volllinie breit. Die Nummern 1 bis 7 aus dem Buch trägst du selbst nach.</p>
+</div></details>
+
+<details class="sec"><summary>Muttern (10)</summary><div class="body">
+<ul>
+<li>Sechskantmutter (ISO 4032), Standardmutter</li>
+<li>Niedrige Sechskantmutter, häufig als Kontermutter</li>
+<li>Hutmutter: schützt das Gewindeende und sieht sauber aus</li>
+<li>Kronenmutter: mit Schlitzen für den Splint</li>
+<li>Flügelmutter: von Hand lösbar</li>
+<li>Selbstsichernde Mutter mit Klemmteil (Kunststoffring)</li>
+<li>Rändelmutter, Vierkantmutter, Schweißmutter</li>
+</ul>
+</div></details>
+
+<details class="sec"><summary>Festigkeitsklassen (13)</summary><div class="body">
+<p>Die Festigkeitsklasse besteht aus zwei Zahlen, zum Beispiel <b>8.8</b>.</p>
+<div class="formula">Zugfestigkeit R<sub>m</sub> = erste Zahl · 100 N/mm²</div><br>
+<div class="formula">Streckgrenze R<sub>e</sub> = erste Zahl · zweite Zahl · 10 N/mm²</div>
+<div class="tw"><table>
+<tr><th>Klasse</th><th>R<sub>m</sub> in N/mm²</th><th>R<sub>e</sub> in N/mm²</th></tr>
+<tr><td>4.6</td><td>400</td><td>240</td></tr>
+<tr><td>8.8</td><td>800</td><td>640</td></tr>
+<tr><td>10.9</td><td>1000</td><td>900</td></tr>
+</table></div>
+<div class="calc">
+<label>Festigkeitsklasse<input id="fk-in" value="8.8" inputmode="decimal"></label>
+<output id="fk-out">R_m = 800 N/mm², R_e = 640 N/mm²</output>
+</div>
+</div></details>
+
+<details class="sec"><summary>Schraubensicherungen (12)</summary><div class="body">
+<div class="tw"><table>
+<tr><th>Sicherung</th><th>Wirkungsweise</th><th>Art</th></tr>
+<tr><td>Kontermutter (zwei Muttern)</td><td>Zweite Mutter wird gegen die erste angezogen, dadurch klemmt das Gewinde</td><td>Losdrehsicherung (Reibung)</td></tr>
+<tr><td>Zahnscheibe / Fächerscheibe</td><td>Zähne krallen sich in Mutter und Bauteil</td><td>Losdrehsicherung (Reibung/Formschluss)</td></tr>
+<tr><td>Schraubenkleber (flüssige Schraubensicherung)</td><td>Härtet im Gewinde aus und klebt die Gewindegänge</td><td>Stoffschluss</td></tr>
+<tr><td>Kronenmutter mit Splint</td><td>Splint steckt durch Bohrung in der Schraube und die Schlitze der Mutter</td><td>Formschluss, Verliersicherung</td></tr>
+<tr><td>Sicherungsblech mit Lappen</td><td>Lappen wird gegen Bauteil und Mutter umgebogen</td><td>Formschluss</td></tr>
+<tr><td>Selbstsichernde Mutter</td><td>Kunststoffring im Mutterkopf klemmt auf dem Gewinde</td><td>Klemmende Sicherung</td></tr>
+<tr><td>Federring</td><td>Hält durch Federkraft die Vorspannung und federt Setzen aus</td><td>Spannsicherung</td></tr>
+</table></div>
+<p><b>Verliersicherung</b> verhindert, dass die Teile ganz verloren gehen (Splint, Sicherungsblech). <b>Losdrehsicherung</b> verhindert das Lösen durch Vibration.</p>
+</div></details>
+
+<details class="sec"><summary>Selbsthemmung (11)</summary><div class="body">
+<p>Ein Gewinde ist <b>selbsthemmend</b>, wenn der Steigungswinkel kleiner ist als der Reibwinkel. Dann reicht die Reibung im Gewinde aus, damit sich die Schraube unter Last nicht von selbst zurückdreht. Befestigungsgewinde haben einen sehr kleinen Steigungswinkel und sind deshalb selbsthemmend. Bei Erschütterungen kann die Hemmung trotzdem verloren gehen, daher die Schraubensicherungen.</p>
+</div></details>
+
+<details class="sec"><summary>Drehmoment und Drehmomentschlüssel (14, 15, 16)</summary><div class="body">
+<p>Ein Drehmoment entsteht, wenn eine Kraft im Abstand zur Drehachse wirkt, zum Beispiel am Hebel eines Schraubenschlüssels. Je größer Kraft und Hebelarm, desto größer das Moment.</p>
+<div class="formula">M = F · l</div>
+<ul>
+<li><b>M</b>: Drehmoment in Nm</li>
+<li><b>F</b>: Kraft in N</li>
+<li><b>l</b>: Hebelarm (Abstand von der Drehachse) in m</li>
+</ul>
+<div class="calc">
+<label>Kraft F in N<input id="m-f" value="150" inputmode="decimal"></label>
+<label>Hebelarm l in m<input id="m-l" value="0,3" inputmode="decimal"></label>
+<output id="m-out">M = 45 Nm</output>
+</div>
+<h4>Warum Drehmomentschlüssel?</h4>
+<p>Wichtige Schraubverbindungen brauchen eine genau definierte Vorspannkraft. Zu lose löst sich die Verbindung oder wird undicht. Zu fest wird die Schraube überdehnt oder reißt ab, oder das Gewinde wird zerstört. Bei mehreren Schrauben (zum Beispiel Flansch, Zylinderkopf) wird so jede Schraube gleichmäßig belastet. Das vorgeschriebene Anzugsdrehmoment steht in der Herstellerangabe oder im Tabellenbuch.</p>
+</div></details>
+
+<h3 class="grp" id="s-rohr">Rohrverbindungen</h3>
+
+<details class="sec"><summary>Lösbare Rohrverbindungen im Überblick (17, 18, 20)</summary><div class="body">
+<ul>
+<li><b>Gewindeverbindung / Verschraubung</b>: Rohre oder Fittings mit Gewinde, oft mit Überwurfmutter</li>
+<li><b>Klemmverbindung</b> (Klemmringverschraubung)</li>
+<li><b>Rohrkupplung</b> (zum Beispiel Gummimanschette mit Schellen, Schnellkupplung)</li>
+<li><b>Flanschverbindung</b></li>
+</ul>
+<h4>Montageregeln</h4>
+<ul>
+<li>Rohre fluchtend und spannungsfrei ausrichten, die Verbindung darf Rohre nicht verziehen.</li>
+<li>Dichtflächen sauber und unbeschädigt, immer neue Dichtungen einsetzen.</li>
+<li>Flanschschrauben über Kreuz und in mehreren Stufen anziehen, am Ende mit dem Drehmomentschlüssel.</li>
+<li>Passende Dichtung für Medium, Druck und Temperatur verwenden.</li>
+</ul>
+</div></details>
+
+<details class="sec"><summary>Klemmverbindung (19)</summary><div class="body">
+<p>Ein Klemmring (oder eine Manschette mit Schellen) wird beim Anziehen der Überwurfmutter oder der Schelle gegen das Rohr gepresst und verformt sich. Er dichtet und hält das Rohr durch Reibung (Kraftschluss). Das Rohr braucht kein Gewinde. Rohr gerade und gratfrei ablängen, sonst dichtet die Verbindung nicht.</p>
+</div></details>
+
+<details class="sec"><summary>Flanschverbindung (21, 22)</summary><div class="body">
+<h4>Vorteile</h4>
+<ul>
+<li>Beliebig oft lösbar, Rohre und Armaturen sind leicht austauschbar</li>
+<li>Für große Nennweiten und hohe Drücke geeignet</li>
+<li>Genormt (Nennweite DN, Nenndruck PN), dadurch passen Teile verschiedener Hersteller</li>
+<li>Rohre müssen zum Lösen nicht gedreht werden</li>
+</ul>
+<h4>Ausführungen</h4>
+<ul>
+<li><b>Vorschweißflansch</b>: wird stumpf an das Rohr geschweißt, hohe Belastbarkeit</li>
+<li><b>Aufschweißflansch (glatter Flansch)</b>: Rohr steckt im Flansch, wird mit Kehlnähten verschweißt</li>
+<li><b>Gewindeflansch</b>: wird auf Rohr mit Gewinde geschraubt, keine Schweißung nötig</li>
+<li><b>Losflansch</b>: dreht sich auf dem Rohr, erleichtert das Ausrichten der Schraubenlöcher</li>
+<li><b>Blindflansch</b>: verschließt ein Rohrende</li>
+</ul>
+</div></details>
+
+<details class="sec"><summary>Arbeitsblatt Rohrverbindungen (20, 23)</summary><div class="body">
+<h4>Wie kann ein Befestigungsgewinde (nicht) gedichtet werden?</h4>
+<ul>
+<li>Ein Befestigungsgewinde (M) dichtet <b>nicht</b> im Gewinde. Dichtung über Dichtring, Flachdichtung oder O-Ring an der Auflagefläche.</li>
+<li>Zylindrisches Rohrgewinde (G) dichtet nicht im Gewinde, sondern über Dichtring oder Flachdichtung.</li>
+<li>Kegeliges Rohrgewinde (R) dichtet im Gewinde mit Hanf und Dichtpaste, PTFE-Band oder anaerobem Dichtmittel.</li>
+</ul>
+<h4>Muffenbogen und Doppelmuffenbogen (DIN EN ISO 1452-3)</h4>
+<ul>
+<li><b>Muffenbogen</b>: Bogen mit <b>einer</b> Muffe und einem Spitzende (glattes Ende).</li>
+<li><b>Doppelmuffenbogen</b>: Bogen mit <b>zwei</b> Muffen, die Rohrenden werden eingesteckt.</li>
+</ul>
+<p class="check">Skizze aus dem Tabellenbuch selbst abzeichnen, dabei jeweils die Muffe kennzeichnen.</p>
+<h4>Schematische Skizzen</h4>
+<ul>
+<li><b>Gewindeverbindung</b>: zwei Rohrenden, dazwischen Muffe oder Überwurfmutter mit Gewindelinien</li>
+<li><b>Flanschverbindung</b>: zwei Rohrenden mit Flanschen, Dichtung zwischen den Flanschen, Schrauben durch beide Flansche</li>
+<li><b>Schnellkupplung</b>: Stecker und Kupplungsteil, die ineinander greifen und über Verriegelung gehalten werden</li>
+</ul>
+</div></details>
+
+<h3 class="grp" id="s-niet">Blindniete</h3>
+
+<details class="sec"><summary>Aufbau und Vorteile (24, 25)</summary><div class="body">
+<p>Der Blindniet besteht aus der <b>Niethülse</b> mit <b>Setzkopf</b> (Flachrundkopf) und dem <b>Zugdorn</b> mit Dornkopf. Der Dorn läuft innen durch die Hülse. Dazwischen liegt die <b>Sollbruchstelle</b> direkt hinter dem Dornkopf.</p>
+<h4>Vorteile</h4>
+<ul>
+<li>Nur von einer Seite zugänglich nötig („blind“)</li>
+<li>Schnell und ohne Hitze zu setzen</li>
+<li>Verbindet verschiedene Werkstoffe und dünne Bleche, Hohlprofile</li>
+<li>Kein Gegenhalter nötig</li>
+</ul>
+<h4>Skizze</h4>
+<p>Hülse als langes Rechteck, links der Dornkopf, rechts der breite Setzkopf. Den Zugdorn als dünne Strichlinie (verdeckte Kante) durch die Hülse zeichnen, am Setzkopf hinaus ins Freie. Die Sollbruchstelle als Einkerbung am Dornkopf-Ende kennzeichnen. Maße wie Nietlänge und Durchmesser aus dem Tabellenbuch (Nennmaß 4,8 mm: <b>Tabellenbuch prüfen</b>).</p>
+</div></details>
+
+<details class="sec"><summary>Setzen eines Blindnietes (26)</summary><div class="body">
+<ol>
+<li>Bauteile aufeinanderlegen und das Loch bohren, etwas größer als der Hülsendurchmesser.</li>
+<li>Gratfrei entgraten.</li>
+<li>Niet mit dem Dorn in die Blindnietzange einführen und durch das Loch stecken, bis der Setzkopf aufliegt.</li>
+<li>Zange schließen: Der Zugdorn wird zurückgezogen, der Dornkopf staucht die Hülse und formt auf der Rückseite den Schließkopf.</li>
+<li>Bei der Sollbruchstelle reißt der Dorn ab. Der Dornrest wird entfernt (bei dichten Nieten bleibt er in der Hülse).</li>
+</ol>
+</div></details>
+</section>
+
+<style>
+.deck{max-width:560px;margin:0 auto}
+.filter{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.filter button{font:inherit;font-size:.9rem;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:99px;padding:5px 13px;cursor:pointer}
+.filter button[aria-pressed="true"]{background:var(--accent);color:#fff;border-color:var(--accent)}
+:root[data-theme="dark"] .filter button[aria-pressed="true"]{color:#0d1624}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .filter button[aria-pressed="true"]{color:#0d1624}}
+.card{width:100%;min-height:230px;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:24px;cursor:pointer;display:flex;flex-direction:column;justify-content:center;font:inherit;color:var(--ink);text-align:left}
+.card small{color:var(--muted);margin-bottom:10px;text-transform:uppercase;letter-spacing:.06em;font-size:.72rem}
+.card .t{font-size:1.15rem;white-space:pre-line}
+.card.back{background:var(--accent-soft);border-color:var(--accent)}
+.card.back .t{font-size:1.02rem}
+.cnt{display:flex;justify-content:space-between;color:var(--muted);font-size:.9rem;margin:10px 0}
+.bar{height:6px;background:var(--line);border-radius:3px;overflow:hidden;margin-bottom:12px}
+.bar i{display:block;height:100%;background:var(--accent);width:0}
+</style>
+<section class="panel" id="p-karten" hidden>
+<h2>Karteikarten</h2>
+<p class="lead">Karte antippen zum Umdrehen. Danach „Gewusst“ oder „Nochmal“. Gewusste Karten bleiben gespeichert und erscheinen nur noch, wenn du „Alle“ wählst.</p>
+<div class="deck">
+<div class="filter" id="kf"></div>
+<div class="bar"><i id="kbar"></i></div>
+<div class="cnt"><span id="kpos"></span><span id="kknown"></span></div>
+<button class="card" id="kcard" aria-live="polite"></button>
+<div class="row" style="margin-top:14px;justify-content:center">
+<button class="btn alt" id="kprev">Zurück</button>
+<button class="btn alt" id="kagain">Nochmal</button>
+<button class="btn" id="kgot">Gewusst</button>
+<button class="btn alt" id="kreset">Zurücksetzen</button>
+</div>
+</div>
+</section>
+
+<style>
+.q{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:20px;max-width:680px}
+.q h3{font-size:1.1rem;margin-bottom:14px}
+.opt{display:block;width:100%;text-align:left;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px 14px;margin-bottom:8px;cursor:pointer}
+.opt:hover:not(:disabled){border-color:var(--accent)}
+.opt.ok{background:var(--good-soft);border-color:var(--good)}
+.opt.no{background:var(--bad-soft);border-color:var(--bad)}
+.opt:disabled{cursor:default;color:var(--ink);opacity:1}
+.expl{margin-top:12px;padding:10px 14px;border-left:3px solid var(--accent);background:var(--accent-soft);border-radius:0 6px 6px 0}
+.res li{margin-bottom:12px}
+.score{font-size:2.2rem;font-weight:600;color:var(--accent);font-variant-numeric:tabular-nums}
+</style>
+<section class="panel" id="p-test" hidden>
+<h2>Selbsttest</h2>
+<p class="lead">20 zufällige Fragen aus allen Themen. Die Antwort wird sofort erklärt, am Ende gibt es eine Auswertung.</p>
+<div id="tbox"></div>
+</section>
+
+<style>
+.kl{background:var(--surface);border:1px solid var(--line);border-radius:8px;margin-bottom:16px}
+.kl h3{padding:12px 16px;font-size:1rem;border-bottom:1px solid var(--line)}
+.ki{display:grid;grid-template-columns:2.2em 1fr auto auto;gap:10px;align-items:center;padding:9px 16px;border-bottom:1px solid var(--line)}
+.ki:last-child{border-bottom:0}
+.ki .n{color:var(--muted);font-variant-numeric:tabular-nums}
+.ki button.st{font:inherit;font-size:.82rem;min-width:118px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:6px;padding:5px 8px;cursor:pointer}
+.ki button.st[data-v="1"]{background:var(--warn-soft)}
+.ki button.st[data-v="2"]{background:var(--accent-soft);border-color:var(--accent)}
+.ki button.st[data-v="3"]{background:var(--good-soft);border-color:var(--good)}
+@media (max-width:560px){.ki{grid-template-columns:2em 1fr auto}.ki .pill{display:none}}
+</style>
+<section class="panel" id="p-kann" hidden>
+<h2>Kann-Liste</h2>
+<p class="lead">Tippe den Status einer Aufgabe, um ihn zu wechseln: offen, bearbeitet, gekannt, beherrsche ich. Dein Stand bleibt im Browser gespeichert.</p>
+<div class="stat"><div><b id="k-pct">0 %</b><small>beherrscht</small></div><div><b id="k-open">26</b><small>noch offen</small></div></div>
+<div id="klist"></div>
+<p class="row"><button class="btn alt" id="kl-reset">Alles zurücksetzen</button></p>
+</section>
+
+</main>
+
+<script>
+const KANN=[
+["Schrauben",[
+[1,"Mindestens fünf Schraubenformen nennen",1],
+[2,"In Buch und Tabellenbuch die Seiten zu „Schrauben“ angeben",1],
+[3,"Normbezeichnungen von Schrauben erläutern",2],
+[4,"Normbezeichnungen von Schrauben selbst erstellen",3],
+[5,"Drei bis fünf Gewindearten nennen",2],
+[6,"Erklären, warum Schrauben eine kraftschlüssige Fügetechnik sind",2],
+[7,"Zeichnung einer Durchsteckverbindung verstehen und erklären",3],
+[8,"Zeichnung einer Einziehverbindung verstehen und erklären",2],
+[9,"Verwendung von Rechts- und Links-Gewinden beschreiben",2],
+[10,"Mindestens fünf verschiedene Muttern nennen",1],
+[11,"Funktionsweise eines selbsthemmenden Gewindes erklären",1],
+[12,"Schraubensicherungen nennen und Wirkungsweise unterscheiden",2],
+[13,"Für Festigkeitsklassen (4.6; 8.8; 10.9) Zugfestigkeit und Streckgrenze bestimmen",2],
+[14,"Angeben, wann ein Drehmoment entsteht/wirkt",2],
+[15,"Formel für das Drehmoment mit Erklärung der Buchstaben aufschreiben",1],
+[16,"Erklären, warum wichtige Schraubverbindungen mit dem Drehmomentschlüssel angezogen werden",3]]],
+["Rohrverbindungen",[
+[17,"Eine Montageregel für lösbare Rohrverbindungen aufschreiben",1],
+[18,"Die wichtigsten lösbaren Rohrverbindungen nennen",1],
+[19,"Das Wirkprinzip einer Klemmverbindung beschreiben",2],
+[20,"Die beiden Rohrverbindungen auf der Lernlandkarte benennen und die Montage kurz beschreiben",3],
+[21,"Die Vorteile einer Flanschverbindung nennen",1],
+[22,"Mögliche Flansch-Ausführungen nennen und eine davon beschreiben",2],
+[23,"Rohrverbindungen im Tabellenbuch finden und verstehen",3]]],
+["Blindnieten",[
+[24,"Die Vorteile des Blindnietens erklären",2],
+[25,"Einen Blindniet genau skizzieren",1],
+[26,"Das Setzen eines Blindnietes beschreiben",2]]]
+];
+const STATI=["offen","bearbeitet","gekannt","beherrsche ich"];
+
+const KARTEN=[
+["S","Nenne mindestens fünf Schraubenformen.","Sechskantschraube, Zylinderschraube mit Innensechskant, Senkschraube, Linsenschraube, Schlitzschraube, Gewindestift, Stiftschraube, Flügelschraube."],
+["S","Warum sind Schrauben eine kraftschlüssige Fügetechnik?","Die Schraube erzeugt eine Vorspannkraft und presst die Teile zusammen. Kräfte werden über Reibung übertragen, nicht über die Schraube selbst."],
+["S","Unterschied ISO 4014 und ISO 4017?","ISO 4014: Sechskantschraube mit Schaft.\nISO 4017: Sechskantschraube mit Gewinde bis Kopf."],
+["S","Lies: Sechskantschraube ISO 4017 – M10 x 50 – 8.8","Sechskantschraube nach ISO 4017, metrisches Gewinde mit 10 mm Nenndurchmesser, 50 mm lang, Festigkeitsklasse 8.8."],
+["S","Was bedeuten l und l_s in der Schraubenskizze?","l = Schraubenlänge, l_s = Schaftlänge (glatter Teil ohne Gewinde)."],
+["S","Was ist der Schaft?","Der glatte, ungewindete Teil der Schraube zwischen Kopf und Gewinde mit vollem Nenndurchmesser."],
+["S","Nenne drei bis fünf Gewindearten mit Kurzzeichen.","Metrisch (M), Feingewinde (M x P), Whitworth-Rohrgewinde (G, R), Trapezgewinde (Tr), Sägengewinde (S), Rundgewinde (Rd)."],
+["S","Was ist ein Rechtsgewinde?","Man dreht es im Uhrzeigersinn hinein und gegen den Uhrzeigersinn heraus. Das ist der Normalfall."],
+["S","Wo gibt es Linksgewinde?","Brenngasflaschen, linkes Fahrradpedal, Spindeln von Winkelschleifern und Kreissägen, Spannschlösser."],
+["S","Warum hat ein Spannschloss ein Rechts- und ein Linksgewinde?","Beim Drehen des Mittelstücks ziehen sich beide Enden gleichzeitig zusammen. Man spannt, ohne die Enden mitzudrehen."],
+["S","Was ist eine Durchsteckverbindung?","Die Schraube geht durch Durchgangslöcher beider Teile und wird mit einer Mutter angezogen."],
+["S","Was ist eine Einziehverbindung?","Ein Bauteil hat ein Durchgangsloch, das andere ein Gewinde. Die Schraube wird ins Gewinde eingezogen, es gibt keine Mutter."],
+["S","Nenne fünf Muttern.","Sechskantmutter, Hutmutter, Kronenmutter, Flügelmutter, selbstsichernde Mutter, Rändelmutter, Vierkantmutter."],
+["S","Wie bestimmt man Zugfestigkeit und Streckgrenze bei 8.8?","R_m = 8 · 100 = 800 N/mm²\nR_e = 8 · 8 · 10 = 640 N/mm²"],
+["S","Festigkeitsklasse 4.6: R_m und R_e?","R_m = 400 N/mm²\nR_e = 4 · 6 · 10 = 240 N/mm²"],
+["S","Festigkeitsklasse 10.9: R_m und R_e?","R_m = 1000 N/mm²\nR_e = 10 · 9 · 10 = 900 N/mm²"],
+["S","Nenne Schraubensicherungen.","Kontermutter, Zahnscheibe, Schraubenkleber, Kronenmutter mit Splint, Sicherungsblech, selbstsichernde Mutter, Federring."],
+["S","Verliersicherung oder Losdrehsicherung?","Verliersicherung hält die Teile, wenn sich die Schraube löst (Splint, Sicherungsblech). Losdrehsicherung verhindert das Lösen selbst (Kontermutter, Kleber, selbstsichernde Mutter)."],
+["S","Wie wirkt eine selbstsichernde Mutter?","Ein Kunststoffring im Mutterkopf klemmt auf dem Gewinde und hemmt die Drehung."],
+["S","Wie wirkt Kronenmutter mit Splint?","Der Splint steckt durch die Schraubenbohrung und die Schlitze der Mutter und verhindert das Drehen (Formschluss)."],
+["S","Wie wirkt ein Federring?","Er hält durch Federkraft die Vorspannung aufrecht und gleicht Setzen aus."],
+["S","Wann ist ein Gewinde selbsthemmend?","Wenn der Steigungswinkel kleiner ist als der Reibwinkel. Die Schraube dreht sich unter Last nicht von selbst zurück."],
+["S","Wann entsteht ein Drehmoment?","Wenn eine Kraft im Abstand (Hebelarm) zur Drehachse wirkt, zum Beispiel am Schraubenschlüssel."],
+["S","Formel für das Drehmoment?","M = F · l\nM in Nm, F in N, l (Hebelarm) in m."],
+["S","Warum zieht man wichtige Schrauben mit dem Drehmomentschlüssel an?","Damit die vorgeschriebene Vorspannkraft erreicht wird: nicht zu lose, nicht überdehnt oder abgerissen, alle Schrauben gleichmäßig."],
+["R","Nenne die wichtigsten lösbaren Rohrverbindungen.","Verschraubung (Gewinde), Klemmverbindung, Rohrkupplung (Schnellkupplung), Flanschverbindung."],
+["R","Nenne eine Montageregel für lösbare Rohrverbindungen.","Zum Beispiel: spannungsfrei montieren, neue Dichtung verwenden, Flanschschrauben über Kreuz anziehen."],
+["R","Wie wirkt eine Klemmverbindung?","Klemmring oder Manschette wird gegen das Rohr gepresst, verformt sich, dichtet und hält durch Reibung."],
+["R","Vorteile einer Flanschverbindung?","Beliebig oft lösbar, für große Nennweiten und hohe Drücke, genormt, Teile leicht austauschbar."],
+["R","Nenne Flansch-Ausführungen.","Vorschweißflansch, Aufschweißflansch, Gewindeflansch, Losflansch, Blindflansch."],
+["R","Muffenbogen oder Doppelmuffenbogen?","Muffenbogen: eine Muffe und ein Spitzende. Doppelmuffenbogen: zwei Muffen."],
+["R","Wie wird ein Befestigungsgewinde gedichtet?","Gar nicht im Gewinde. Über Dichtring, Flachdichtung oder O-Ring. Nur kegelige Rohrgewinde (R) dichten im Gewinde mit Hanf, PTFE-Band oder Dichtmittel."],
+["B","Vorteile des Blindnietens?","Nur einseitiger Zugang nötig, schnell, keine Wärme, verschiedene Werkstoffe und dünne Bleche, kein Gegenhalter."],
+["B","Aus welchen Teilen besteht ein Blindniet?","Niethülse mit Setzkopf (Flachrundkopf) und Zugdorn mit Dornkopf."],
+["B","Wie wird ein Blindniet gesetzt?","Loch bohren und entgraten, Niet mit Dorn in die Zange, durchstecken bis der Setzkopf aufliegt, Zange betätigen: Schließkopf bildet sich, Dorn reißt an der Sollbruchstelle ab."],
+["B","Was ist die Sollbruchstelle?","Die vorgegebene Stelle am Zugdorn, an der er nach dem Setzen abreißt."]
+];
+const KNAMEN={A:"Alle",S:"Schrauben",R:"Rohrverbindungen",B:"Blindniete"};
+
+const QUIZ=[
+["Welche Aussage über Schraubverbindungen stimmt?",["Sie sind kraftschlüssig und lösbar","Sie sind stoffschlüssig und unlösbar","Sie sind nur formschlüssig","Sie sind nur mit Mutter möglich"],0,"Die Vorspannkraft erzeugt Reibung zwischen den Teilen (Kraftschluss). Die Verbindung lässt sich ohne Zerstörung lösen."],
+["Wofür steht ISO 4017?",["Sechskantschraube mit Gewinde bis Kopf","Sechskantschraube mit Schaft","Zylinderschraube mit Innensechskant","Sechskantmutter"],0,"ISO 4014 hat einen Schaft, ISO 4017 hat Gewinde bis zum Kopf."],
+["Was bedeutet M12 in der Normbezeichnung?",["Metrisches Gewinde, Nenndurchmesser 12 mm","Länge 12 mm","Festigkeitsklasse 12","Schlüsselweite 12 mm"],0,"M steht für metrisches Gewinde, die Zahl ist der Nenndurchmesser in mm."],
+["In „ISO 4014 – M12 x 80 – 8.8“ ist 80 …",["die Länge in mm","die Zugfestigkeit","die Schlüsselweite","die Gewindelänge in Zoll"],0,"Die Zahl nach dem x ist die Schraubenlänge in mm."],
+["Welche Normbezeichnung passt: M8, 75 mm lang, Klasse 8.8, Gewinde bis Kopf?",["Sechskantschraube ISO 4017 – M8 x 75 – 8.8","Sechskantschraube ISO 4014 – M8 x 75 – 8.8","Sechskantschraube ISO 4017 – M75 x 8 – 8.8","Sechskantmutter ISO 4032 – M8"],0,"Gewinde bis Kopf bedeutet ISO 4017, mit Schaft wäre ISO 4014."],
+["Was ist der Schaft einer Schraube?",["Der ungewindete Teil unter dem Kopf","Der Schraubenkopf","Das Gewindeende","Die Mutter"],0,"Der Schaft ist glatt und hat den vollen Nenndurchmesser."],
+["Wofür steht l_s in der Schraubenskizze?",["Schaftlänge","Schlüsselweite","Schraubenlänge gesamt","Steigung"],0,"l ist die Schraubenlänge, l_s die Schaftlänge."],
+["Welches Gewinde ist ein Bewegungsgewinde?",["Trapezgewinde","Metrisches Regelgewinde","Metrisches Feingewinde","Holzschraubengewinde"],0,"Trapez-, Säge- und Rundgewinde wandeln Drehung in Längsbewegung."],
+["Wie dreht man ein Rechtsgewinde ein?",["Im Uhrzeigersinn","Gegen den Uhrzeigersinn","Beliebig","Nur mit Maschine"],0,"Rechtsgewinde: im Uhrzeigersinn hinein, dagegen heraus."],
+["Wo findet man typischerweise ein Linksgewinde?",["An Brenngasflaschen","An Wasserhähnen","An Radmuttern aller Fahrräder","An Blindnieten"],0,"Brenngasanschlüsse haben Linksgewinde, damit sie nicht mit Sauerstoff verwechselt werden."],
+["Warum hat ein Spannschloss Rechts- und Linksgewinde?",["Beide Enden bewegen sich beim Drehen gleichzeitig aufeinander zu","Es ist billiger","Es rostet weniger","Es lässt sich nicht lösen"],0,"Man dreht nur das Mittelstück und spannt, ohne die Enden zu verdrehen."],
+["Was kennzeichnet eine Einziehverbindung?",["Die Schraube wird in ein Gewinde eines Bauteils eingeschraubt","Die Schraube geht mit Mutter durch beide Teile","Die Teile werden geklebt","Die Teile werden verschweißt"],0,"Ein Bauteil hat das Gewinde, es braucht keine Mutter."],
+["Welche Linie ist die Mittellinie einer Schraube in der Zeichnung?",["Strichpunktlinie schmal","Volllinie breit","Strichlinie breit","Volllinie schmal"],0,"Mittellinien werden als schmale Strichpunktlinie gezeichnet."],
+["Welche Linie zeigt eine verdeckte Kante?",["Strichlinie schmal","Volllinie breit","Strichpunktlinie","Zickzacklinie"],0,"Verdeckte Kanten sind schmal gestrichelt."],
+["Wofür steht die Volllinie breit?",["Sichtbare Kanten","Verdeckte Kanten","Mittellinien","Maßlinien"],0,"Sichtbare Kanten und Umrisse sind breite Volllinien."],
+["Welche ist keine Mutter?",["Gewindestift","Hutmutter","Kronenmutter","Flügelmutter"],0,"Der Gewindestift ist eine Schraube ohne Kopf."],
+["Festigkeitsklasse 8.8: Wie groß ist die Zugfestigkeit?",["800 N/mm²","88 N/mm²","640 N/mm²","8 N/mm²"],0,"R_m = 8 · 100 = 800 N/mm²."],
+["Festigkeitsklasse 8.8: Wie groß ist die Streckgrenze?",["640 N/mm²","800 N/mm²","88 N/mm²","320 N/mm²"],0,"R_e = 8 · 8 · 10 = 640 N/mm²."],
+["Festigkeitsklasse 4.6: Streckgrenze?",["240 N/mm²","400 N/mm²","460 N/mm²","600 N/mm²"],0,"R_e = 4 · 6 · 10 = 240 N/mm²."],
+["Festigkeitsklasse 10.9: Zugfestigkeit?",["1000 N/mm²","109 N/mm²","900 N/mm²","10,9 N/mm²"],0,"R_m = 10 · 100 = 1000 N/mm²."],
+["Welche Schraubensicherung ist eine Verliersicherung mit Formschluss?",["Kronenmutter mit Splint","Schraubenkleber","Federring","Kontermutter"],0,"Der Splint verhindert formschlüssig das Verdrehen und Verlieren."],
+["Wie wirkt Schraubenkleber?",["Er härtet im Gewinde aus und klebt die Gewindegänge (Stoffschluss)","Er schmiert das Gewinde","Er dehnt die Schraube","Er rostet das Gewinde fest"],0,"Flüssige Schraubensicherung klebt das Gewinde und verhindert Lösen."],
+["Wie sichert eine Kontermutter?",["Zweite Mutter wird gegen die erste angezogen und klemmt das Gewinde","Sie verkürzt die Schraube","Sie verklebt die Schraube","Sie wird eingeschweißt"],0,"Die Klemmung zwischen den Muttern erzeugt Reibung im Gewinde."],
+["Wann ist ein Gewinde selbsthemmend?",["Steigungswinkel kleiner als Reibwinkel","Steigungswinkel größer als Reibwinkel","Immer bei Linksgewinde","Nur mit Splint"],0,"Dann reicht die Reibung, damit sich die Schraube unter Last nicht zurückdreht."],
+["Formel für das Drehmoment?",["M = F · l","M = F / l","M = F + l","M = l / F"],0,"Drehmoment ist Kraft mal Hebelarm."],
+["Eine Kraft von 200 N wirkt am Hebelarm 0,25 m. Wie groß ist M?",["50 Nm","800 Nm","5 Nm","200,25 Nm"],0,"M = 200 N · 0,25 m = 50 Nm."],
+["Warum benutzt man einen Drehmomentschlüssel?",["Für die vorgeschriebene Vorspannkraft ohne Überdehnung","Damit die Schraube schneller dreht","Um das Gewinde zu schmieren","Er ersetzt die Mutter"],0,"Zu lose löst sich die Verbindung, zu fest wird die Schraube überdehnt oder reißt."],
+["Wie werden Flanschschrauben angezogen?",["Über Kreuz in mehreren Stufen","Reihum in einem Zug","Nur zwei Schrauben","Mit Hammerschlägen"],0,"Über Kreuz gibt gleichmäßigen Anpressdruck auf die Dichtung."],
+["Welche ist keine lösbare Rohrverbindung?",["Schweißverbindung","Flanschverbindung","Verschraubung","Schnellkupplung"],0,"Schweißen ist unlösbar."],
+["Wie wirkt eine Klemmverbindung?",["Klemmring wird gegen das Rohr gepresst und dichtet durch Verformung","Das Rohr wird verschweißt","Das Rohr wird geklebt","Das Rohr hat ein Gewinde"],0,"Kraftschluss durch Anpressen, das Rohr braucht kein Gewinde."],
+["Welcher Vorteil gilt für Flanschverbindungen?",["Beliebig oft lösbar, auch für große Nennweiten","Immer dichter als Schweißen","Braucht keine Dichtung","Nur für kleine Rohre"],0,"Flansche sind genormt, lösbar und für große Nennweiten und hohe Drücke geeignet."],
+["Was unterscheidet Doppelmuffenbogen vom Muffenbogen?",["Zwei Muffen statt einer Muffe und einem Spitzende","Er hat zwei Bögen","Er ist aus Metall","Er hat Gewinde"],0,"Doppelmuffenbogen: an beiden Enden eine Muffe."],
+["Welches Rohrgewinde dichtet im Gewinde?",["Kegeliges Rohrgewinde R","Zylindrisches Gewinde M","Trapezgewinde","Zylindrisches Gewinde G ohne Dichtmittel"],0,"R ist kegelig und dichtet mit Hanf, PTFE-Band oder Dichtmittel."],
+["Welcher Vorteil gehört zum Blindniet?",["Nur einseitiger Zugang nötig","Braucht Schweißgerät","Muss von beiden Seiten gehalten werden","Nur für dicke Bauteile"],0,"„Blind“ bedeutet: Man setzt von einer Seite."],
+["Wie heißt der Kopf, der beim Blindniet vor dem Setzen schon da ist?",["Setzkopf","Schließkopf","Dornkopf","Zylinderkopf"],0,"Der Setzkopf (Flachrundkopf) liegt auf, der Schließkopf entsteht beim Setzen."],
+["Was passiert an der Sollbruchstelle?",["Der Zugdorn reißt nach dem Setzen ab","Die Hülse bricht","Der Setzkopf platzt","Das Bauteil bricht"],0,"Sobald die Hülse gestaucht ist, reißt der Dorn an der vorgegebenen Stelle."],
+["Wie wird die Nietbohrung gewählt?",["Etwas größer als der Hülsendurchmesser","Genau halb so groß","Doppelt so groß","Gar keine Bohrung"],0,"Die Hülse muss sich durchstecken lassen, darf aber kaum Spiel haben."]
+];
+
+const $=(s,r=document)=>r.querySelector(s);
+const $$=(s,r=document)=>[...r.querySelectorAll(s)];
+let store={kann:{},karten:{},test:null};
+try{const x=localStorage.getItem("lf32");if(x)store=Object.assign(store,JSON.parse(x))}catch(e){}
+function save(){try{localStorage.setItem("lf32",JSON.stringify(store))}catch(e){}}
+
+function show(tab){
+  $$(".panel").forEach(p=>p.hidden=p.id!=="p-"+tab);
+  $$("nav.tabs button").forEach(b=>b.setAttribute("aria-selected",String(b.dataset.tab===tab)));
+  try{history.replaceState(null,"","#"+tab)}catch(e){}
+  window.scrollTo(0,0);
+  if(tab==="start")stats();
+}
+$$("nav.tabs button").forEach(b=>b.addEventListener("click",()=>show(b.dataset.tab)));
+$$("[data-go]").forEach(b=>b.addEventListener("click",()=>show(b.dataset.go)));
+$$("[data-open]").forEach(b=>b.addEventListener("click",()=>{const t=document.getElementById(b.dataset.open);t.scrollIntoView({behavior:"smooth",block:"start"})}));
+
+function stats(){
+  const all=KANN.flatMap(g=>g[1]);
+  const m=all.filter(a=>store.kann[a[0]]===3).length;
+  $("#s-kann").textContent=Math.round(m/all.length*100)+" %";
+  const k=Object.values(store.karten).filter(Boolean).length;
+  $("#s-karten").textContent=k+" / "+KARTEN.length;
+  $("#s-test").textContent=store.test==null?"–":store.test+" / 20";
+}
+
+function fk(){
+  const v=$("#fk-in").value.replace(",",".").trim().split(".");
+  const a=parseInt(v[0],10),b=parseInt(v[1],10);
+  $("#fk-out").textContent=(isNaN(a)||isNaN(b))?"Format: 8.8":"R_m = "+(a*100)+" N/mm², R_e = "+(a*b*10)+" N/mm²";
+}
+$("#fk-in").addEventListener("input",fk);
+function num(s){return parseFloat(String(s).replace(",","."))}
+function mom(){
+  const f=num($("#m-f").value),l=num($("#m-l").value);
+  $("#m-out").textContent=(isNaN(f)||isNaN(l))?"Zahlen eingeben":"M = "+(Math.round(f*l*100)/100).toString().replace(".",",")+" Nm";
+}
+$("#m-f").addEventListener("input",mom);
+$("#m-l").addEventListener("input",mom);
+
+let filter="A",deck=[],idx=0,flipped=false;
+function buildDeck(){
+  deck=KARTEN.map((k,i)=>({k,i})).filter(o=>(filter==="A"||o.k[0]===filter));
+  const rest=deck.filter(o=>!store.karten[o.i]);
+  if(rest.length&&$("#kf").dataset.hide==="1")deck=rest;
+  idx=Math.min(idx,Math.max(deck.length-1,0));
+  flipped=false;
+}
+function renderFilter(){
+  const f=$("#kf");f.innerHTML="";
+  Object.keys(KNAMEN).forEach(k=>{
+    const b=document.createElement("button");b.textContent=KNAMEN[k];b.setAttribute("aria-pressed",String(filter===k));
+    b.addEventListener("click",()=>{filter=k;idx=0;f.dataset.hide=k==="A"?"0":"1";buildDeck();renderFilter();renderCard()});
+    f.appendChild(b);
+  });
+}
+function renderCard(){
+  const c=$("#kcard");
+  if(!deck.length){c.className="card";c.innerHTML="<span class=\"t\">Alle Karten in diesem Bereich sind gewusst. Wähle „Alle“ oder setze zurück.</span>";$("#kpos").textContent="";}
+  else{
+    const o=deck[idx];
+    c.className="card"+(flipped?" back":"");
+    c.innerHTML="";
+    const s=document.createElement("small");s.textContent=(flipped?"Antwort · ":"Frage · ")+KNAMEN[o.k[0]];
+    const t=document.createElement("span");t.className="t";t.textContent=flipped?o.k[2]:o.k[1];
+    c.append(s,t);
+    $("#kpos").textContent="Karte "+(idx+1)+" von "+deck.length;
+  }
+  const g=Object.values(store.karten).filter(Boolean).length;
+  $("#kknown").textContent=g+" von "+KARTEN.length+" gewusst";
+  $("#kbar").style.width=(g/KARTEN.length*100)+"%";
+}
+function nextCard(step){
+  if(!deck.length)return;
+  idx=(idx+step+deck.length)%deck.length;flipped=false;renderCard();
+}
+$("#kcard").addEventListener("click",()=>{if(deck.length){flipped=!flipped;renderCard()}});
+$("#kprev").addEventListener("click",()=>nextCard(-1));
+$("#kagain").addEventListener("click",()=>{if(deck.length){store.karten[deck[idx].i]=false;save();nextCard(1)}});
+$("#kgot").addEventListener("click",()=>{
+  if(!deck.length)return;
+  store.karten[deck[idx].i]=true;save();
+  if($("#kf").dataset.hide==="1"){const keep=idx;buildDeck();idx=Math.min(keep,Math.max(deck.length-1,0));flipped=false;renderCard()}
+  else nextCard(1);
+});
+$("#kreset").addEventListener("click",()=>{store.karten={};save();$("#kf").dataset.hide=filter==="A"?"0":"1";buildDeck();renderCard()});
+
+let T=null;
+function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function startTest(){
+  const qs=shuffle(QUIZ).slice(0,20).map(q=>{
+    const o=shuffle(q[1].map((t,i)=>({t,ok:i===q[2]})));
+    return {q:q[0],o,e:q[3],pick:null};
+  });
+  T={qs,i:0};renderTest();
+}
+function renderTest(){
+  const box=$("#tbox");box.innerHTML="";
+  if(!T){
+    const b=document.createElement("button");b.className="btn";b.textContent="Test starten";b.addEventListener("click",startTest);
+    box.appendChild(b);
+    if(store.test!=null){const p=document.createElement("p");p.style.marginTop="12px";p.textContent="Letztes Ergebnis: "+store.test+" von 20.";box.appendChild(p)}
+    return;
+  }
+  if(T.i>=T.qs.length){
+    const s=T.qs.filter(q=>q.pick!==null&&q.o[q.pick].ok).length;
+    store.test=s;save();
+    const w=T.qs.filter(q=>!(q.pick!==null&&q.o[q.pick].ok));
+    const d=document.createElement("div");d.className="q";
+    d.innerHTML="<div class=\"score\">"+s+" / 20</div><p>"+(s>=18?"Sehr sicher.":s>=14?"Gut, die falschen Fragen noch einmal ansehen.":s>=10?"Solide Basis, geh den Lernstoff noch einmal durch.":"Noch Lücken: erst Lernstoff und Karteikarten, dann nochmal testen.")+"</p>";
+    if(w.length){
+      const h=document.createElement("h3");h.textContent="Das war falsch";h.style.margin="14px 0 10px";d.appendChild(h);
+      const ul=document.createElement("ul");ul.className="res";ul.style.paddingLeft="1.2em";
+      w.forEach(q=>{const li=document.createElement("li");const a=document.createElement("b");a.textContent=q.q;const r=document.createElement("div");r.textContent="Richtig: "+q.o.find(o=>o.ok).t+". "+q.e;li.append(a,r);ul.appendChild(li)});
+      d.appendChild(ul);
+    }
+    const b=document.createElement("button");b.className="btn";b.textContent="Neuer Test";b.addEventListener("click",startTest);
+    d.appendChild(b);box.appendChild(d);return;
+  }
+  const q=T.qs[T.i];
+  const d=document.createElement("div");d.className="q";
+  const meta=document.createElement("p");meta.style.color="var(--muted)";meta.textContent="Frage "+(T.i+1)+" von "+T.qs.length;
+  const h=document.createElement("h3");h.textContent=q.q;
+  d.append(meta,h);
+  q.o.forEach((o,k)=>{
+    const b=document.createElement("button");b.className="opt";b.textContent=o.t;
+    if(q.pick!==null){b.disabled=true;if(o.ok)b.classList.add("ok");else if(k===q.pick)b.classList.add("no")}
+    b.addEventListener("click",()=>{if(q.pick===null){q.pick=k;renderTest()}});
+    d.appendChild(b);
+  });
+  if(q.pick!==null){
+    const e=document.createElement("div");e.className="expl";e.textContent=(q.o[q.pick].ok?"Richtig. ":"Nicht ganz. ")+q.e;d.appendChild(e);
+    const n=document.createElement("button");n.className="btn";n.style.marginTop="12px";n.textContent=T.i===T.qs.length-1?"Auswertung":"Weiter";
+    n.addEventListener("click",()=>{T.i++;renderTest()});d.appendChild(n);
+  }
+  box.appendChild(d);
+}
+
+function renderKann(){
+  const box=$("#klist");box.innerHTML="";
+  KANN.forEach(g=>{
+    const w=document.createElement("div");w.className="kl";
+    const h=document.createElement("h3");h.textContent=g[0];w.appendChild(h);
+    g[1].forEach(a=>{
+      const r=document.createElement("div");r.className="ki";
+      const n=document.createElement("span");n.className="n";n.textContent=a[0];
+      const t=document.createElement("span");t.textContent=a[1];
+      const p=document.createElement("span");p.className="pill p"+a[2];p.textContent="Wichtigkeit "+a[2];
+      const b=document.createElement("button");b.className="st";
+      const set=()=>{const v=store.kann[a[0]]||0;b.dataset.v=v;b.textContent=STATI[v]};
+      set();
+      b.addEventListener("click",()=>{store.kann[a[0]]=((store.kann[a[0]]||0)+1)%4;save();set();kstats()});
+      r.append(n,t,p,b);w.appendChild(r);
+    });
+    box.appendChild(w);
+  });
+  kstats();
+}
+function kstats(){
+  const all=KANN.flatMap(g=>g[1]);
+  const m=all.filter(a=>store.kann[a[0]]===3).length;
+  const o=all.filter(a=>!store.kann[a[0]]).length;
+  $("#k-pct").textContent=Math.round(m/all.length*100)+" %";
+  $("#k-open").textContent=o;
+}
+$("#kl-reset").addEventListener("click",()=>{store.kann={};save();renderKann()});
+
+$("#kf").dataset.hide="0";
+buildDeck();renderFilter();renderCard();renderTest();renderKann();stats();
+const h=(location.hash||"").slice(1);
+if(["start","stoff","karten","test","kann"].includes(h))show(h);
+</script>
+</body>
+</html>
